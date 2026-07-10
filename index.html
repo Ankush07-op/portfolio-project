@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Ankush Pandey - Creative Web Developer & UI/UX Enthusiast. Explore my latest projects, web development blogs, and notes sharing platforms.">
+    <title>Ankush Pandey | Creative Web Developer & UI/UX Enthusiast</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <div class="theme-switcher">
+                <label for="theme-toggle" class="switch-label">
+                    <input type="checkbox" id="theme-toggle" class="switch-checkbox">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h1>Ankush Pandey</h1>
+
+            <p class="hero-subtitle">Creative Web Developer & UI/UX Enthusiast</p>
+            <p>I design and build beautiful, responsive, and user-friendly websites and applications.</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/2.JPG" class="about-me-image"
+                        alt="A professional headshot of Ankush Pandey smiling, with a neutral background"
+                        loading="lazy">
+                </div>
+            </div>
+
+            <div class="about-text">
+                <p>
+                    Hello! I'm Ankush Pandey, a passionate and creative web developer based in Lucknow. My journey into
+                    the world of code began with a fascination for how elegant design and powerful technology could come
+                    together to create amazing digital experiences.
+                </p>
+                <p>
+                    I specialize in front-end development, with a strong command of HTML, CSS, and JavaScript. I love
+                    bringing ideas to life in the browser and am always eager to learn new technologies and frameworks
+                    to enhance my skills. When I'm not coding, you can find me exploring the outdoors, reading a good
+                    book, or working on personal projects that challenge me to think outside the box.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+
+            <div class="projects-container">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Have a question or want to work together? Feel free to reach out!</p>
+            <form id="contact-form" action="https://formspree.io/f/mojobgav" method="POST">
+                <div>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="user_name" placeholder="Your name" required>
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="user_email" placeholder="Your Email" required>
+                </div>
+                <div>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="user_message" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <div id="form-status"></div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Ankush Pandey. All Rights Reserved.</p>
+            <ul>
+                <li><a href="https://github.com/Ankush07-op" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://linkedin.com/in/pandey-ankush" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
