@@ -46,9 +46,9 @@ const projects = [
     {
         title: "Portfolio Project",
         description: "A responsive personal portfolio built from scratch using HTML, CSS, and vanilla JavaScript. Features a dynamic theme switcher, custom glassmorphism components, and fluid animations.",
-        imageUrl: "images/2.png", // Corrected default preview to 2.png
-        liveUrl: "#",
-        codeUrl: "https://github.com/Ankush07-op",
+        imageUrl: "images/portfolio-project-pic.png",
+        liveUrl: "https://portfolio-project-ankush16.vercel.app/",
+        codeUrl: "https://github.com/Ankush07-op/portfolio-project",
         technologies: ["HTML5", "CSS3", "JavaScript"]
     },
     {
